@@ -1,0 +1,10 @@
+# 고릴라캠핑 인스타 게시 이력 (공개 정보만)
+
+| 게시일(KST) | 상품 | 형식 | 링크 |
+|---|---|---|---|
+| 2026-11-19 | 하이그라운즈 어반러쉬 LED 랜턴 | 캐러셀 4 | https://www.instagram.com/p/Df6Uymil9uK/ |
+| 2026-11-20 | 하이그라운즈 빅 루미 에어 VER.2 | 캐러셀 5 | https://www.instagram.com/p/Df8j5mxDyXS/ |
+| 2026-11-30 | 카즈미 피싱 마스터 키친툴 세트 | 단일 | https://www.instagram.com/p/DgXIssKjczd/ |
+| 2026-12-01 | 블랙스미스 모루 차량용 휴지통 | 캐러셀 5 | https://www.instagram.com/p/DgZQ5n_IN68/ |
+| 2026-12-02 | 홀리데이 폴디 싱글 난방텐트 | 캐러셀 2 | https://www.instagram.com/p/Dgbpl9Cjyfj/ |
+| 2026-12-15 | 아베나키 피나클 3000 LED 가로등 랜턴 | 캐러셀 6 | https://www.instagram.com/p/Dg9ZZnuF8LM/ |
