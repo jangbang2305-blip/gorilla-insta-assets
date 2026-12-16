@@ -8,3 +8,4 @@
 | 2026-12-01 | 블랙스미스 모루 차량용 휴지통 | 캐러셀 5 | https://www.instagram.com/p/DgZQ5n_IN68/ |
 | 2026-12-02 | 홀리데이 폴디 싱글 난방텐트 | 캐러셀 2 | https://www.instagram.com/p/Dgbpl9Cjyfj/ |
 | 2026-12-15 | 아베나키 피나클 3000 LED 가로등 랜턴 | 캐러셀 6 | https://www.instagram.com/p/Dg9ZZnuF8LM/ |
+| 2026-12-16 | 아베나키 하이엔드 백패커스 덕다운 글로브 | 캐러셀 5 | https://www.instagram.com/p/Dg_e3H_jcYf/ |
