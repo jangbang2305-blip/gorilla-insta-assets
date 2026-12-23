@@ -11,3 +11,4 @@
 | 2026-12-16 | 아베나키 하이엔드 백패커스 덕다운 글로브 | 캐러셀 5 | https://www.instagram.com/p/Dg_e3H_jcYf/ |
 | 2026-12-17 | 모노스탠다드 방수·보냉 쇼핑백 L | 캐러셀 7 | https://www.instagram.com/p/DhCDqeMnTke/ |
 | 2026-12-23 | 하이그라운즈 어반러쉬 텔레스코픽 이소가스 토치 | 캐러셀 3 | https://www.instagram.com/p/DhRg9Y9DYex/ |
+| 2026-12-23 | 다잡 모델 Y 전용 2분 차박텐트 | 단일 | https://www.instagram.com/p/DhRksHyjuaH/ |
